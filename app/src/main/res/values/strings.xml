@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">DeviceFeatureDemo</string>
+    <string name="title">Device Feature Demo</string>
+    <string name="btn_capture_photo">Capture Photo</string>
+    <string name="btn_get_location">Get GPS Location</string>
+    <string name="btn_read_sensor">Read Sensor Data</string>
+    <string name="btn_stop_sensor">Stop Sensor</string>
+    <string name="latitude">Latitude: --</string>
+    <string name="longitude">Longitude: --</string>
+    <string name="accel_x">X: --</string>
+    <string name="accel_y">Y: --</string>
+    <string name="accel_z">Z: --</string>
+    <string name="location_unavailable">Location unavailable</string>
+    <string name="no_accelerometer">No accelerometer available</string>
+    <string name="no_camera">No camera available</string>
+    <string name="permission_denied">Permission denied</string>
+    <string name="permission_rationale_camera">Camera permission is required to take photos.</string>
+    <string name="permission_rationale_location">Location permission is required to get GPS coordinates.</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="cancel">Cancel</string>
+</resources>
